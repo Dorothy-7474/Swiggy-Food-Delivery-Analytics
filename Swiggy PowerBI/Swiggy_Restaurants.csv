@@ -1,0 +1,301 @@
+RestaurantID,RestaurantName,Cuisine,City,PriceRange,Rating,IsCloudKitchen
+REST0001,Spice Kitchen 1,North Indian,Kolkata,Mid,4.2,Yes
+REST0002,Tandoor Bites 2,Biryani,Chennai,Budget,4.5,No
+REST0003,Spice Hub 3,Biryani,Kolkata,Mid,4.9,No
+REST0004,Royal House 4,Desserts,Hyderabad,Budget,4.0,No
+REST0005,Tasty Bites 5,Chinese,Mumbai,Mid,3.8,No
+REST0006,Tasty Hub 6,South Indian,Mumbai,Mid,4.3,No
+REST0007,Urban House 7,South Indian,Mumbai,Mid,4.1,No
+REST0008,Spice Corner 8,Biryani,Bengaluru,Mid,4.2,Yes
+REST0009,Royal Express 9,Healthy,Delhi NCR,Budget,3.9,Yes
+REST0010,Urban Express 10,Fast Food,Chennai,Budget,4.3,No
+REST0011,Spice Express 11,Fast Food,Delhi NCR,Budget,4.1,No
+REST0012,Green Bites 12,Chinese,Bengaluru,Budget,3.2,No
+REST0013,Green Kitchen 13,Chinese,Chennai,Mid,4.0,No
+REST0014,Green Hub 14,Healthy,Kolkata,Budget,4.2,No
+REST0015,Golden Corner 15,Chinese,Delhi NCR,Budget,4.6,Yes
+REST0016,Tandoor Hub 16,North Indian,Bengaluru,Mid,3.9,No
+REST0017,Green Bites 17,Pizza,Chennai,Budget,3.8,No
+REST0018,Tasty House 18,North Indian,Delhi NCR,Premium,4.6,Yes
+REST0019,Tandoor House 19,Chinese,Pune,Premium,3.9,No
+REST0020,Dosa Express 20,Biryani,Hyderabad,Budget,4.2,No
+REST0021,Green Kitchen 21,Pizza,Pune,Mid,4.3,No
+REST0022,Tasty House 22,North Indian,Bengaluru,Mid,4.4,No
+REST0023,Urban Hub 23,Fast Food,Hyderabad,Premium,4.1,No
+REST0024,Golden House 24,North Indian,Hyderabad,Mid,3.6,Yes
+REST0025,Spice Express 25,Biryani,Chennai,Budget,4.5,No
+REST0026,Tandoor House 26,Biryani,Bengaluru,Budget,3.9,No
+REST0027,Tandoor House 27,Biryani,Hyderabad,Mid,3.9,No
+REST0028,Urban Corner 28,Chinese,Mumbai,Mid,4.9,Yes
+REST0029,Tandoor Kitchen 29,Biryani,Chennai,Mid,4.5,No
+REST0030,Tandoor House 30,Healthy,Bengaluru,Budget,3.7,No
+REST0031,Dosa Kitchen 31,South Indian,Bengaluru,Premium,3.9,No
+REST0032,Tandoor Kitchen 32,Chinese,Kolkata,Mid,4.0,No
+REST0033,Dosa Corner 33,North Indian,Chennai,Budget,3.8,No
+REST0034,Tandoor Hub 34,Chinese,Mumbai,Budget,3.3,No
+REST0035,Urban Bites 35,North Indian,Mumbai,Budget,4.4,Yes
+REST0036,Green Hub 36,Desserts,Delhi NCR,Mid,4.4,No
+REST0037,Royal Bites 37,South Indian,Mumbai,Budget,4.2,No
+REST0038,Golden House 38,Healthy,Bengaluru,Premium,3.9,No
+REST0039,Tandoor House 39,North Indian,Kolkata,Budget,4.2,No
+REST0040,Dosa House 40,Fast Food,Bengaluru,Budget,4.4,Yes
+REST0041,Tandoor Express 41,Biryani,Chennai,Mid,3.7,Yes
+REST0042,Green Express 42,Fast Food,Chennai,Budget,4.0,No
+REST0043,Dosa Bites 43,Pizza,Chennai,Premium,3.9,No
+REST0044,Royal House 44,North Indian,Mumbai,Mid,4.4,Yes
+REST0045,Golden Hub 45,Fast Food,Mumbai,Premium,4.2,No
+REST0046,Royal Hub 46,North Indian,Hyderabad,Budget,3.6,No
+REST0047,Dosa Hub 47,South Indian,Kolkata,Budget,3.9,Yes
+REST0048,Spice Bites 48,Pizza,Mumbai,Budget,4.8,Yes
+REST0049,Tasty Hub 49,Biryani,Bengaluru,Premium,3.7,Yes
+REST0050,Tasty Express 50,Healthy,Delhi NCR,Mid,4.2,No
+REST0051,Tandoor Kitchen 51,Desserts,Bengaluru,Mid,3.8,No
+REST0052,Tandoor Express 52,Chinese,Mumbai,Mid,4.6,No
+REST0053,Dosa Corner 53,South Indian,Chennai,Premium,4.1,No
+REST0054,Spice Express 54,North Indian,Mumbai,Mid,3.9,No
+REST0055,Tandoor Express 55,North Indian,Delhi NCR,Mid,3.6,Yes
+REST0056,Green Express 56,Fast Food,Hyderabad,Budget,4.0,No
+REST0057,Dosa Bites 57,Pizza,Bengaluru,Budget,4.5,No
+REST0058,Tasty Corner 58,North Indian,Bengaluru,Budget,4.4,No
+REST0059,Golden Kitchen 59,Chinese,Kolkata,Budget,3.6,No
+REST0060,Spice Corner 60,Pizza,Pune,Mid,4.8,No
+REST0061,Golden Hub 61,Biryani,Pune,Mid,4.0,No
+REST0062,Urban House 62,Chinese,Delhi NCR,Mid,3.7,No
+REST0063,Green House 63,Healthy,Delhi NCR,Budget,4.2,Yes
+REST0064,Golden Hub 64,Chinese,Bengaluru,Budget,3.8,No
+REST0065,Urban Hub 65,South Indian,Mumbai,Mid,3.9,No
+REST0066,Tandoor Bites 66,Chinese,Bengaluru,Mid,3.8,No
+REST0067,Royal Corner 67,South Indian,Delhi NCR,Mid,4.1,No
+REST0068,Golden Bites 68,Chinese,Delhi NCR,Premium,3.9,No
+REST0069,Spice Bites 69,Chinese,Bengaluru,Budget,3.4,Yes
+REST0070,Tasty Corner 70,North Indian,Bengaluru,Budget,4.3,No
+REST0071,Golden Bites 71,Biryani,Delhi NCR,Budget,3.9,No
+REST0072,Royal Bites 72,Biryani,Bengaluru,Budget,4.6,Yes
+REST0073,Urban Hub 73,Fast Food,Bengaluru,Budget,4.3,No
+REST0074,Urban Corner 74,South Indian,Mumbai,Mid,4.4,Yes
+REST0075,Green Hub 75,North Indian,Pune,Mid,4.2,No
+REST0076,Golden House 76,Fast Food,Hyderabad,Mid,4.6,No
+REST0077,Urban Bites 77,Chinese,Delhi NCR,Premium,4.0,Yes
+REST0078,Tasty Bites 78,Biryani,Mumbai,Mid,3.7,Yes
+REST0079,Dosa Corner 79,South Indian,Delhi NCR,Premium,4.2,Yes
+REST0080,Golden House 80,South Indian,Bengaluru,Mid,3.0,No
+REST0081,Tasty Kitchen 81,South Indian,Mumbai,Mid,4.0,No
+REST0082,Golden Bites 82,Chinese,Delhi NCR,Mid,4.2,No
+REST0083,Dosa House 83,Fast Food,Bengaluru,Mid,3.9,No
+REST0084,Tasty House 84,South Indian,Hyderabad,Budget,4.6,Yes
+REST0085,Golden Bites 85,South Indian,Delhi NCR,Mid,4.4,No
+REST0086,Golden Bites 86,Chinese,Bengaluru,Mid,4.2,No
+REST0087,Tandoor Express 87,Fast Food,Bengaluru,Budget,3.9,No
+REST0088,Dosa Hub 88,Chinese,Delhi NCR,Mid,4.6,No
+REST0089,Golden Hub 89,North Indian,Pune,Mid,3.8,Yes
+REST0090,Tandoor Corner 90,Biryani,Bengaluru,Budget,3.9,No
+REST0091,Tasty Corner 91,Chinese,Delhi NCR,Mid,4.4,No
+REST0092,Dosa Corner 92,Healthy,Mumbai,Mid,4.4,Yes
+REST0093,Dosa Express 93,Biryani,Mumbai,Premium,4.9,No
+REST0094,Dosa House 94,North Indian,Kolkata,Premium,4.0,No
+REST0095,Spice Bites 95,Fast Food,Hyderabad,Budget,3.3,No
+REST0096,Tasty Kitchen 96,North Indian,Mumbai,Budget,4.4,No
+REST0097,Green House 97,Chinese,Delhi NCR,Mid,4.6,No
+REST0098,Urban Kitchen 98,North Indian,Kolkata,Budget,4.0,Yes
+REST0099,Royal House 99,Biryani,Pune,Mid,4.7,Yes
+REST0100,Spice Express 100,North Indian,Delhi NCR,Mid,4.8,No
+REST0101,Urban House 101,Healthy,Delhi NCR,Premium,3.8,Yes
+REST0102,Dosa Corner 102,North Indian,Delhi NCR,Budget,3.9,No
+REST0103,Golden Hub 103,Healthy,Bengaluru,Mid,3.6,No
+REST0104,Tandoor Express 104,Desserts,Kolkata,Mid,4.3,No
+REST0105,Spice Bites 105,Biryani,Mumbai,Mid,4.4,No
+REST0106,Tasty Kitchen 106,Chinese,Bengaluru,Premium,4.4,No
+REST0107,Dosa Hub 107,Chinese,Bengaluru,Budget,3.6,No
+REST0108,Golden Kitchen 108,Fast Food,Kolkata,Budget,3.8,Yes
+REST0109,Tandoor Hub 109,North Indian,Kolkata,Mid,3.5,Yes
+REST0110,Royal Hub 110,South Indian,Hyderabad,Budget,3.4,Yes
+REST0111,Royal House 111,North Indian,Delhi NCR,Mid,3.5,Yes
+REST0112,Tandoor House 112,Chinese,Hyderabad,Premium,3.4,No
+REST0113,Urban House 113,North Indian,Mumbai,Mid,4.0,No
+REST0114,Tandoor Corner 114,Desserts,Pune,Mid,4.3,No
+REST0115,Green Corner 115,Chinese,Delhi NCR,Budget,4.4,Yes
+REST0116,Tandoor Hub 116,South Indian,Pune,Premium,4.1,No
+REST0117,Dosa Hub 117,South Indian,Hyderabad,Mid,3.8,No
+REST0118,Spice Express 118,North Indian,Hyderabad,Budget,4.1,No
+REST0119,Tasty Corner 119,North Indian,Hyderabad,Budget,4.3,No
+REST0120,Tasty Corner 120,North Indian,Chennai,Budget,4.0,Yes
+REST0121,Golden Express 121,Fast Food,Pune,Budget,4.1,Yes
+REST0122,Golden Express 122,North Indian,Hyderabad,Mid,4.0,No
+REST0123,Tandoor Express 123,Pizza,Mumbai,Budget,3.9,Yes
+REST0124,Tandoor Hub 124,Healthy,Mumbai,Budget,4.1,Yes
+REST0125,Dosa Corner 125,Desserts,Bengaluru,Mid,3.6,No
+REST0126,Tasty House 126,North Indian,Pune,Budget,4.5,No
+REST0127,Royal Express 127,Pizza,Delhi NCR,Budget,3.5,No
+REST0128,Royal House 128,Biryani,Bengaluru,Mid,4.3,Yes
+REST0129,Dosa Corner 129,Healthy,Hyderabad,Mid,3.5,No
+REST0130,Tandoor Corner 130,South Indian,Pune,Mid,4.7,No
+REST0131,Tasty Hub 131,Biryani,Kolkata,Mid,4.5,Yes
+REST0132,Royal Corner 132,Biryani,Kolkata,Budget,3.8,Yes
+REST0133,Urban Corner 133,North Indian,Pune,Budget,3.9,No
+REST0134,Royal House 134,Biryani,Bengaluru,Mid,3.6,Yes
+REST0135,Urban House 135,Fast Food,Delhi NCR,Mid,4.1,Yes
+REST0136,Tandoor Hub 136,Pizza,Chennai,Mid,4.3,Yes
+REST0137,Golden Hub 137,Pizza,Hyderabad,Premium,4.9,Yes
+REST0138,Tasty Bites 138,North Indian,Mumbai,Mid,3.5,No
+REST0139,Urban Express 139,Fast Food,Bengaluru,Mid,4.6,No
+REST0140,Golden Hub 140,South Indian,Pune,Premium,3.9,No
+REST0141,Tasty Express 141,Fast Food,Chennai,Budget,4.2,No
+REST0142,Golden Corner 142,North Indian,Pune,Budget,4.5,No
+REST0143,Green House 143,Chinese,Mumbai,Premium,4.3,No
+REST0144,Green Bites 144,Chinese,Mumbai,Budget,4.3,Yes
+REST0145,Tasty Bites 145,Fast Food,Pune,Budget,4.0,Yes
+REST0146,Urban Hub 146,Biryani,Hyderabad,Budget,4.1,No
+REST0147,Dosa Corner 147,Pizza,Hyderabad,Mid,4.2,No
+REST0148,Dosa Express 148,North Indian,Bengaluru,Budget,4.6,No
+REST0149,Golden Corner 149,South Indian,Bengaluru,Mid,3.5,No
+REST0150,Tasty Corner 150,Fast Food,Chennai,Mid,3.9,Yes
+REST0151,Tandoor House 151,South Indian,Pune,Budget,3.6,No
+REST0152,Royal Express 152,Pizza,Mumbai,Budget,3.7,Yes
+REST0153,Tandoor Kitchen 153,South Indian,Pune,Premium,3.8,No
+REST0154,Green House 154,Fast Food,Bengaluru,Budget,4.6,No
+REST0155,Green Express 155,North Indian,Delhi NCR,Budget,4.9,No
+REST0156,Spice Kitchen 156,Desserts,Mumbai,Mid,4.7,No
+REST0157,Spice Kitchen 157,North Indian,Delhi NCR,Mid,3.6,No
+REST0158,Urban Express 158,Chinese,Bengaluru,Mid,4.1,No
+REST0159,Urban Corner 159,Chinese,Mumbai,Budget,3.6,No
+REST0160,Spice Corner 160,South Indian,Delhi NCR,Budget,4.3,No
+REST0161,Golden Hub 161,Biryani,Delhi NCR,Budget,4.6,No
+REST0162,Urban Express 162,Biryani,Bengaluru,Mid,4.3,No
+REST0163,Tandoor House 163,Pizza,Hyderabad,Budget,4.5,Yes
+REST0164,Green Bites 164,Healthy,Bengaluru,Budget,4.0,Yes
+REST0165,Golden Kitchen 165,Pizza,Kolkata,Mid,3.3,No
+REST0166,Green House 166,Fast Food,Mumbai,Mid,3.3,No
+REST0167,Urban House 167,North Indian,Bengaluru,Budget,4.1,No
+REST0168,Golden Hub 168,North Indian,Mumbai,Budget,4.3,No
+REST0169,Tandoor Corner 169,North Indian,Delhi NCR,Premium,4.6,No
+REST0170,Tandoor Bites 170,North Indian,Delhi NCR,Budget,4.0,Yes
+REST0171,Royal Kitchen 171,Pizza,Hyderabad,Mid,4.1,Yes
+REST0172,Tandoor Corner 172,North Indian,Bengaluru,Budget,4.2,No
+REST0173,Royal Express 173,South Indian,Delhi NCR,Mid,4.5,No
+REST0174,Spice Bites 174,Chinese,Delhi NCR,Budget,4.1,No
+REST0175,Tasty Kitchen 175,North Indian,Kolkata,Mid,3.6,No
+REST0176,Green House 176,South Indian,Pune,Premium,4.5,No
+REST0177,Urban Corner 177,South Indian,Delhi NCR,Budget,4.3,Yes
+REST0178,Urban Kitchen 178,Chinese,Mumbai,Premium,4.3,Yes
+REST0179,Dosa Hub 179,North Indian,Bengaluru,Budget,3.6,Yes
+REST0180,Spice Bites 180,North Indian,Hyderabad,Budget,4.1,Yes
+REST0181,Golden House 181,Desserts,Delhi NCR,Mid,3.4,No
+REST0182,Golden Express 182,Fast Food,Delhi NCR,Mid,3.3,No
+REST0183,Tasty Kitchen 183,Fast Food,Chennai,Budget,4.0,No
+REST0184,Green Corner 184,South Indian,Delhi NCR,Mid,3.9,No
+REST0185,Royal Hub 185,Healthy,Chennai,Mid,4.3,No
+REST0186,Green House 186,Pizza,Mumbai,Premium,4.7,Yes
+REST0187,Golden House 187,Chinese,Mumbai,Premium,4.1,No
+REST0188,Dosa Kitchen 188,South Indian,Kolkata,Premium,4.8,Yes
+REST0189,Golden Bites 189,Pizza,Delhi NCR,Mid,3.9,No
+REST0190,Golden Kitchen 190,North Indian,Kolkata,Mid,4.4,No
+REST0191,Spice Kitchen 191,Biryani,Bengaluru,Mid,3.6,No
+REST0192,Spice Express 192,Desserts,Kolkata,Budget,4.2,No
+REST0193,Tandoor Bites 193,Desserts,Bengaluru,Mid,4.0,No
+REST0194,Tasty Hub 194,Desserts,Chennai,Budget,4.0,No
+REST0195,Tandoor Kitchen 195,Chinese,Delhi NCR,Budget,4.3,No
+REST0196,Urban Corner 196,North Indian,Bengaluru,Budget,3.3,No
+REST0197,Spice Express 197,South Indian,Mumbai,Budget,4.1,No
+REST0198,Royal Hub 198,South Indian,Delhi NCR,Mid,3.8,Yes
+REST0199,Dosa Corner 199,Biryani,Delhi NCR,Mid,4.1,Yes
+REST0200,Royal Corner 200,Fast Food,Delhi NCR,Mid,4.3,Yes
+REST0201,Tasty Corner 201,Healthy,Bengaluru,Budget,3.9,No
+REST0202,Tandoor Corner 202,South Indian,Kolkata,Mid,3.9,No
+REST0203,Golden Express 203,Chinese,Mumbai,Budget,3.6,No
+REST0204,Tandoor Bites 204,North Indian,Chennai,Budget,4.3,No
+REST0205,Green House 205,Pizza,Kolkata,Budget,3.8,No
+REST0206,Green Bites 206,Chinese,Kolkata,Mid,4.3,No
+REST0207,Green Hub 207,South Indian,Bengaluru,Premium,3.5,No
+REST0208,Dosa Corner 208,Biryani,Pune,Budget,4.7,Yes
+REST0209,Spice Bites 209,Chinese,Delhi NCR,Budget,3.7,No
+REST0210,Green Corner 210,Pizza,Hyderabad,Mid,4.6,Yes
+REST0211,Dosa Bites 211,South Indian,Mumbai,Mid,3.9,Yes
+REST0212,Tasty Bites 212,Biryani,Bengaluru,Budget,4.3,Yes
+REST0213,Golden Corner 213,Chinese,Delhi NCR,Mid,4.0,Yes
+REST0214,Green Express 214,North Indian,Kolkata,Budget,4.4,No
+REST0215,Tandoor Kitchen 215,North Indian,Delhi NCR,Premium,4.1,Yes
+REST0216,Golden Express 216,South Indian,Kolkata,Budget,4.6,Yes
+REST0217,Green Kitchen 217,Chinese,Chennai,Mid,4.4,No
+REST0218,Golden Express 218,Biryani,Bengaluru,Mid,4.4,No
+REST0219,Royal Kitchen 219,Fast Food,Kolkata,Mid,4.8,Yes
+REST0220,Tasty Hub 220,Desserts,Bengaluru,Mid,3.8,No
+REST0221,Tandoor Hub 221,North Indian,Mumbai,Mid,4.6,Yes
+REST0222,Royal Corner 222,Healthy,Delhi NCR,Budget,4.1,No
+REST0223,Urban Kitchen 223,Chinese,Kolkata,Budget,3.5,Yes
+REST0224,Spice Corner 224,Pizza,Bengaluru,Mid,4.3,No
+REST0225,Urban Kitchen 225,South Indian,Mumbai,Budget,4.0,No
+REST0226,Spice Bites 226,Fast Food,Bengaluru,Mid,4.8,No
+REST0227,Green House 227,Fast Food,Bengaluru,Mid,3.9,No
+REST0228,Golden House 228,North Indian,Delhi NCR,Mid,4.1,Yes
+REST0229,Urban Hub 229,Desserts,Delhi NCR,Premium,4.2,No
+REST0230,Royal House 230,North Indian,Delhi NCR,Budget,3.3,No
+REST0231,Green Corner 231,Chinese,Bengaluru,Mid,4.3,Yes
+REST0232,Tasty Express 232,North Indian,Delhi NCR,Budget,3.7,No
+REST0233,Royal House 233,Biryani,Delhi NCR,Mid,4.7,No
+REST0234,Tandoor Kitchen 234,North Indian,Kolkata,Mid,4.8,No
+REST0235,Royal Bites 235,Biryani,Mumbai,Mid,4.1,No
+REST0236,Golden House 236,Fast Food,Hyderabad,Mid,3.4,No
+REST0237,Golden Corner 237,Biryani,Delhi NCR,Mid,4.2,Yes
+REST0238,Tasty House 238,Pizza,Chennai,Budget,4.2,No
+REST0239,Spice House 239,Chinese,Hyderabad,Mid,4.4,No
+REST0240,Spice House 240,Fast Food,Kolkata,Budget,4.0,No
+REST0241,Urban Corner 241,Chinese,Hyderabad,Mid,3.6,No
+REST0242,Spice Hub 242,Desserts,Mumbai,Budget,4.0,Yes
+REST0243,Tandoor House 243,North Indian,Delhi NCR,Mid,3.7,No
+REST0244,Urban Kitchen 244,Desserts,Pune,Mid,4.8,No
+REST0245,Urban Hub 245,North Indian,Mumbai,Mid,3.8,No
+REST0246,Spice Bites 246,Pizza,Kolkata,Budget,3.8,No
+REST0247,Royal Kitchen 247,North Indian,Delhi NCR,Budget,4.1,Yes
+REST0248,Royal Hub 248,Fast Food,Kolkata,Mid,3.6,No
+REST0249,Urban Corner 249,North Indian,Bengaluru,Budget,3.9,Yes
+REST0250,Golden House 250,Pizza,Chennai,Mid,4.0,No
+REST0251,Royal Kitchen 251,South Indian,Delhi NCR,Budget,3.9,No
+REST0252,Tasty Bites 252,North Indian,Mumbai,Budget,4.0,Yes
+REST0253,Urban Corner 253,Desserts,Hyderabad,Budget,4.6,No
+REST0254,Urban Kitchen 254,Biryani,Bengaluru,Mid,4.3,No
+REST0255,Golden Bites 255,Pizza,Bengaluru,Budget,3.6,No
+REST0256,Royal House 256,Pizza,Pune,Mid,3.9,No
+REST0257,Spice Hub 257,North Indian,Delhi NCR,Mid,4.4,No
+REST0258,Tasty Corner 258,North Indian,Mumbai,Budget,3.8,No
+REST0259,Golden Kitchen 259,Fast Food,Bengaluru,Mid,4.1,No
+REST0260,Golden Express 260,Pizza,Bengaluru,Mid,4.1,No
+REST0261,Spice Kitchen 261,North Indian,Mumbai,Premium,4.3,No
+REST0262,Tandoor Express 262,Desserts,Delhi NCR,Budget,4.0,No
+REST0263,Dosa Bites 263,North Indian,Bengaluru,Budget,4.0,No
+REST0264,Urban House 264,Fast Food,Bengaluru,Budget,3.7,Yes
+REST0265,Green Bites 265,Biryani,Delhi NCR,Mid,4.2,Yes
+REST0266,Green Bites 266,Chinese,Pune,Budget,3.7,Yes
+REST0267,Urban Hub 267,Chinese,Pune,Premium,4.8,No
+REST0268,Dosa Kitchen 268,South Indian,Kolkata,Mid,4.1,No
+REST0269,Dosa Bites 269,Chinese,Mumbai,Budget,4.0,No
+REST0270,Tasty House 270,Biryani,Bengaluru,Mid,4.4,No
+REST0271,Green Corner 271,North Indian,Pune,Budget,4.1,Yes
+REST0272,Spice Express 272,North Indian,Hyderabad,Budget,4.1,No
+REST0273,Royal House 273,Biryani,Mumbai,Mid,4.1,Yes
+REST0274,Tandoor Hub 274,North Indian,Delhi NCR,Mid,3.8,No
+REST0275,Golden Kitchen 275,North Indian,Kolkata,Mid,3.7,No
+REST0276,Green Express 276,South Indian,Pune,Budget,3.8,No
+REST0277,Tandoor Express 277,North Indian,Kolkata,Budget,4.6,No
+REST0278,Urban Corner 278,Desserts,Delhi NCR,Budget,3.8,No
+REST0279,Tasty Bites 279,South Indian,Bengaluru,Budget,3.9,Yes
+REST0280,Green Bites 280,Fast Food,Delhi NCR,Budget,3.9,No
+REST0281,Tandoor Hub 281,North Indian,Bengaluru,Budget,4.4,No
+REST0282,Dosa Hub 282,Fast Food,Bengaluru,Budget,4.9,No
+REST0283,Tasty Bites 283,Healthy,Bengaluru,Mid,3.7,Yes
+REST0284,Royal Hub 284,Fast Food,Mumbai,Budget,4.3,No
+REST0285,Green Kitchen 285,Fast Food,Bengaluru,Budget,4.1,No
+REST0286,Green Express 286,Chinese,Mumbai,Budget,4.0,No
+REST0287,Spice Express 287,Chinese,Hyderabad,Budget,4.3,Yes
+REST0288,Dosa Express 288,Desserts,Hyderabad,Mid,3.6,Yes
+REST0289,Tandoor Corner 289,South Indian,Bengaluru,Budget,4.4,No
+REST0290,Royal House 290,Biryani,Pune,Budget,4.2,No
+REST0291,Green Kitchen 291,Fast Food,Pune,Budget,3.7,No
+REST0292,Golden Corner 292,South Indian,Kolkata,Budget,4.8,No
+REST0293,Tandoor Bites 293,Chinese,Bengaluru,Premium,4.4,No
+REST0294,Urban House 294,North Indian,Chennai,Mid,4.6,No
+REST0295,Dosa Bites 295,Fast Food,Delhi NCR,Premium,3.5,No
+REST0296,Urban Kitchen 296,North Indian,Chennai,Premium,4.0,Yes
+REST0297,Urban Express 297,South Indian,Kolkata,Budget,3.9,No
+REST0298,Green Express 298,South Indian,Bengaluru,Mid,4.4,No
+REST0299,Spice Express 299,Fast Food,Pune,Budget,4.7,No
+REST0300,Royal Express 300,Chinese,Pune,Budget,3.3,Yes
